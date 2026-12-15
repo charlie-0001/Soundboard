@@ -8,6 +8,7 @@
 
 
 int prepare_sounds();
+std::string get_file_name(std::filesystem::path path);
 void data_callback(ma_device* p_device, void* p_output, const void* p_input, ma_uint32 frame_count);
 
 std::vector<std::filesystem::path> sounds;
@@ -170,8 +171,8 @@ int main() {
 
 
 /**
-  * @brief stores all mp3 file paths into global sounds vector
-  * @throws -1 if theres an error, 0 on success
+  * @brief Stores all mp3 file paths into global sounds vector.
+  * @throws -1 if theres an error, 0 on success.
   */
 int prepare_sounds() {
     std::filesystem::path folder = "sounds";
@@ -195,6 +196,12 @@ int prepare_sounds() {
     return 0;
 }
 
+/*
+ * @brief Returns the name of a file as a string.
+ */
+std::string get_file_name(std::filesystem::path path) {
+    return path.stem().string().c_str();
+}
 
 void data_callback(ma_device* p_device, void* p_output, const void* p_input, ma_uint32 frame_count) {
     ma_engine *p_engine = (ma_engine*)p_device -> pUserData;
