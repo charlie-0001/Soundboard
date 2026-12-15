@@ -1,0 +1,3 @@
+C:\msys64\ucrt64\bin\cmake.exe -E rm -f CMakeFiles\soundboard.dir/objects.a
+C:\msys64\ucrt64\bin\ar.exe qc CMakeFiles\soundboard.dir/objects.a @CMakeFiles\soundboard.dir\objects1.rsp
+C:\msys64\ucrt64\bin\g++.exe -g -Wl,--whole-archive CMakeFiles\soundboard.dir/objects.a -Wl,--no-whole-archive -o "Bee's Soundboard.exe" -Wl,--out-implib,"libBee's Soundboard.dll.a" -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles\soundboard.dir\linkLibs.rsp
