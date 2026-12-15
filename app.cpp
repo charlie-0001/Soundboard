@@ -1,7 +1,7 @@
 #include "raylib.h"
-#include "headers/IElement.hpp"
-#include "headers/Button.hpp"
-#include "headers/my_utils.hpp"
+#include "IElement.hpp"
+#include "Button.hpp"
+#include "my_utils.hpp"
 #include <vector>
 #include <memory>
 
