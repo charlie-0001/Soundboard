@@ -8,9 +8,11 @@ include_directories(headers)
 add_executable(soundboard
     main.cpp
     app.cpp
+    my_utils.cpp
     classes/Button.cpp
     classes/Dropdown.cpp
-    my_utils.cpp
+    classes/ButtonContainer.cpp
+    classes/TextContainer.cpp
 )
 
 set_target_properties(soundboard PROPERTIES
