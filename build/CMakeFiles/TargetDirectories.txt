@@ -1,3 +1,0 @@
-C:/Users/Charl/Documents/Projects/C++/Soundboard/build/CMakeFiles/soundboard.dir
-C:/Users/Charl/Documents/Projects/C++/Soundboard/build/CMakeFiles/edit_cache.dir
-C:/Users/Charl/Documents/Projects/C++/Soundboard/build/CMakeFiles/rebuild_cache.dir
