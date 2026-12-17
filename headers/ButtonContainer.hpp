@@ -8,18 +8,13 @@
 
 class ButtonContainer : public IElement {
 private:
-    Rectangle bounds;
+    Rectangle rect;
     Color color;
     std::vector<Button> buttons;
 
 public:
-    ButtonContainer(Rectangle bounds, Color color, std::vector<Button> = std::vector<Button>());
+    ButtonContainer(Rectangle rect, Color color, std::vector<Button> buttons = std::vector<Button>());
 
-    void update(Vector2 mouse_pos) {
-
-    }
-
-    void render() {
-
-    }
+    void update(Vector2 mouse_pos) override;
+    void render() override;
 };
