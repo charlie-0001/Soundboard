@@ -1,6 +1,7 @@
 #include "raylib.h"
 #include "IElement.hpp"
 #include "Button.hpp"
+#include "TextContainer.hpp"
 #include "my_utils.hpp"
 #include <vector>
 #include <memory>
@@ -24,7 +25,7 @@ int display_gui() {
     button_bounds.x = pos.x;
     button_bounds.y = pos.y;
 
-    elements.push_back(std::make_unique<Button>(button_bounds, LIGHTGRAY, "Hey guys!"));
+    elements.push_back(std::make_unique<TextContainer>(Rectangle(pos.x, 15, button_bounds.width, button_bounds.height), LIGHTGRAY, "BEE'S SOUNDBOARD", BLACK, 30, true));
     // this is centered right now on both axies. Place it at the top or you will die.
 
     while (!WindowShouldClose()) {
