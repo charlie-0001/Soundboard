@@ -1,6 +1,6 @@
 #define MINIAUDIO_IMPLEMENTATION
-#include "miniaudio.h"
-#include "app.hpp"
+#include "headers/miniaudio.h"
+#include "headers/app.hpp"
 #include <iostream>
 #include <string>
 #include <filesystem>
@@ -48,7 +48,7 @@ int main() {
             vb_cable_id_found = true;
         }
 
-        if (name.find("USB Audio Device") != std::string::npos) {
+        if (name.find("Realtek") != std::string::npos) {
             playback_device_id = playback_device_info[i].id;
             playback_device_id_found = true;
         }
