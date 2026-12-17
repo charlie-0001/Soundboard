@@ -5,21 +5,20 @@
 #include <vector>
 #include <memory>
 
-
-const int screen_width = 500;
-const int screen_height = 1500;
+#define SCREEN_WIDTH 500
+#define SCREEN_HEIGHT 1500
 
 
 int display_gui() {
     SetTraceLogLevel(LOG_WARNING);
-    InitWindow(screen_width, screen_height, "Bee's Soundboard");
+    InitWindow(SCREEN_WIDTH, SCREEN_HEIGHT, "Bee's Soundboard");
     SetTargetFPS(30);
 
     std::vector<std::unique_ptr<IElement>> elements; // all elements go in here
 
-    Rectangle screen_bounds = {0, 0, screen_width, screen_height};
+    Rectangle screen_bounds = {0, 0, SCREEN_WIDTH, SCREEN_HEIGHT};
 
-    Rectangle button_bounds = {0, 0, 100, 100};
+    Rectangle button_bounds = {0, 0, SCREEN_WIDTH - 30, 100};
     Vector2 pos = CenterPositionInRect(screen_bounds, button_bounds);
 
     button_bounds.x = pos.x;
