@@ -34,7 +34,7 @@ int display_gui() {
         }
 
         BeginDrawing();
-            ClearBackground(RAYWHITE);
+            ClearBackground(Color(255, 190, 200, 0));
             
             for (int i = 0; i < elements.size(); i++) {
                 elements[i] -> render();
