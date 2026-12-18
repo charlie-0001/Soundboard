@@ -1,14 +1,15 @@
-cmake_minimum_required(VERSION 3.20)
-project ("Bee's Soundboard" CXX)
+cmake_minimum_required(VERSION 3.28)
+project("Bee's Soundboard" CXX)
 
-set(CMAKE_CXX_STANDARD 20)
-
-include_directories(headers)
+set(CMAKE_CXX_STANDARD 23)
+set(CMAKE_CXX_STANDARD_REQUIRED ON)
+set(CMAKE_EXPORT_COMPILE_COMMANDS ON)
 
 add_executable(soundboard
     main.cpp
-    app.cpp
     my_utils.cpp
+    miniaudio.cpp
+    classes/App.cpp
     classes/Button.cpp
     classes/Dropdown.cpp
     classes/ButtonContainer.cpp
