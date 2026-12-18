@@ -158,7 +158,8 @@ int main() {
     }
     */
 
-    display_gui();
+    App app(30, "Bee's Soundboard", 500.0, 1500.0, Color(255, 190, 200, 0));
+    app.run();
 
     std::cout << "Program done running!";
 
