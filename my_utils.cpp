@@ -1,18 +1,26 @@
 #include "headers/my_utils.hpp"
 
+
 /*
- * @brief 
- * @returns center position vector2 for other_rect relative to rect
+ * @returns Vector 2 with position of centered rect_to_center relative to rect.
  */
-Vector2 CenterPositionInRect(Rectangle rect, Rectangle other_rect) {
-    return Vector2(
-        rect.x + (rect.width - other_rect.width) / 2.0f,
-        rect.y + (rect.height - other_rect.height) / 2.0f
-    );
+Vector2 CenterPositionInRect(const Rectangle& rect, const Rectangle& rect_to_center) {
+    return Vector2{
+        rect.x + (rect.width - rect_to_center.width) / 2.0f,
+        rect.y + (rect.height - rect_to_center.height) / 2.0f
+    };
 }
 
 /*
- * @brief draws windows 96 style borders around a rectangle
+ * @brief Centers a rect.
+ */
+void CenterRectInRect(const Rectangle& rect, Rectangle& rect_to_center) {
+    Vector2 pos = CenterPositionInRect(rect, rect_to_center);
+    rect_to_center.x = pos.x;
+    rect_to_center.y = pos.y;
+}
+/*
+ * @brief Draws a windows 96 style border around a rectangle.
  */
 void DrawBorders(Rectangle rect) {
     Vector2 top_left     = {rect.x, rect.y};
