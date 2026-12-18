@@ -1,6 +1,5 @@
 #include "../headers/TextContainer.hpp"
 #include "../headers/my_utils.hpp"
-#include <cmath>
 
 
 TextContainer::TextContainer(Rectangle rect, Color color, std::string text, Color text_color, int font_size, bool is_rainbow) :
