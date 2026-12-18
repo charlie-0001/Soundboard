@@ -147,7 +147,6 @@ int main() {
         return -1;
     }
 
-
     /*
     for (int i = 0; i < sounds.size(); i++) {
         ma_engine_play_sound(&engine, sounds[i].string().c_str(), NULL);
@@ -172,7 +171,7 @@ int main() {
 
 /**
   * @brief Stores all mp3 file paths into global sounds vector.
-  * @throws -1 if theres an error, 0 on success.
+  * @returns -1 if theres an error, 0 on success.
   */
 int prepare_sounds() {
     std::filesystem::path folder = "sounds";
