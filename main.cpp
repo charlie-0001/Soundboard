@@ -1,4 +1,3 @@
-#define MINIAUDIO_IMPLEMENTATION
 #include "headers/miniaudio.h"
 #include "headers/app.hpp"
 #include <iostream>
