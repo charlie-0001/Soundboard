@@ -28,7 +28,8 @@ void TextContainer::render() {
         float text_width = MeasureText(text.c_str(), font_size);
         float text_height = font_size;
     
-        Vector2 center = CenterPositionInRect(rect, Rectangle(0, 0, text_width, text_height));
+        Rectangle text_rect(Rectangle(0, 0, text_width, text_height));
+        Vector2 center = CenterPositionInRect(rect, text_rect);
         DrawText(text.c_str(), center.x, center.y, font_size, text_color);
     }
 
