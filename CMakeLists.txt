@@ -14,6 +14,7 @@ add_executable(soundboard
     classes/Dropdown.cpp
     classes/ButtonContainer.cpp
     classes/TextContainer.cpp
+    classes/SoundEngine.cpp
 )
 
 set_target_properties(soundboard PROPERTIES
