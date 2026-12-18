@@ -2,7 +2,7 @@
 #include "../headers/my_utils.hpp"
 
 
-Button::Button(Rectangle rect, Color color, std::string text = "", int font_size = 30) :
+Button::Button(Rectangle rect, Color color, std::string text, int font_size) :
     rect(rect), 
     base_color(color), 
     current_color(color), 
